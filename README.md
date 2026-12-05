@@ -26,7 +26,7 @@ CSV — Persistência local dos dados.
 ## Como executar no Windows
 
 1. Extraia o ZIP.
-2. Abra a pasta `controle-financeiro-java`.
+2. Abra a pasta `Financias`.
 3. Dê dois cliques em `executar.bat`.
 
 Ou abra o PowerShell nessa pasta e execute:
