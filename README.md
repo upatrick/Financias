@@ -4,7 +4,8 @@ Repositório com finalidade didática, desenvolvido para praticar e aprofundar c
 
 Abaixo, uma captura de tela da aplicação em execução:
 
-<img width="291" height="297" alt="image" src="https://github.com/user-attachments/assets/98e89dc6-2024-4c0e-833b-2eb5f7884818" />
+<img width="264" height="284" alt="image" src="https://github.com/user-attachments/assets/96a7c50f-c97c-4398-9b88-77019e7da8e9" />
+
 
 
 # Controle Financeiro em Java
